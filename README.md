@@ -2,7 +2,7 @@
 
 ![Design preview for the Hotel booking confirmation page coding challenge](./preview.JPG)
 
-##Solución de inteligencia de negocios construida en Power BI para analizar de forma descriptiva la operación comercial, el inventario, el abastecimiento y el comportamiento de clientes de una papelería. El tablero centraliza métricas clave de venta, rotación y existencias, e incorpora segmentación RFM y un motor de recomendaciones orientado a impulsar las compras.
+Solución de inteligencia de negocios construida en Power BI para analizar de forma descriptiva la operación comercial, el inventario, el abastecimiento y el comportamiento de clientes de una papelería. El tablero centraliza métricas clave de venta, rotación y existencias, e incorpora segmentación RFM y un motor de recomendaciones orientado a impulsar las compras.
 
 ## 🎯 Objetivos del proyecto
 Monitorear el desempeño comercial general y detectar productos de mayor rotación o margen.
